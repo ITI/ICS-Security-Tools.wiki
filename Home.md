@@ -8,7 +8,7 @@ The code repository will house any specific scripts, tools, configurations, or o
 ### General Structure:
 [./configurations/](https://github.com/ITI/ICS-Security-Tools/tree/master/configurations)
 
-[./protocols/](https://github.com/ITI/ICS-Security-Tools/tree/master/protocols)
+[./protocols/](https://github.com/ITI/ICS-Security-Tools/wiki/Protocols)
 
 [./scripts/](https://github.com/ITI/ICS-Security-Tools/tree/master/scripts)
 
