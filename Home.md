@@ -6,13 +6,13 @@ This effort intends to pull together tools, tips, and tricks of the trade to wor
 The code repository will house any specific scripts, tools, configurations, or other useful tidbits to utilize in this space.  This wiki will attempt to describe setup and use of the code repository tools.
 
 ### Wiki Structure:
-[./configurations/](https://github.com/ITI/ICS-Security-Tools/wiki/Configurations)
+[Configurations](https://github.com/ITI/ICS-Security-Tools/wiki/Configurations)
 
-[./protocols/](https://github.com/ITI/ICS-Security-Tools/wiki/Protocols)
+[Protocols](https://github.com/ITI/ICS-Security-Tools/wiki/Protocols)
 
-[./scripts/](https://github.com/ITI/ICS-Security-Tools/tree/master/scripts)
+[Scripts](https://github.com/ITI/ICS-Security-Tools/wiki/scripts)
 
-[./tools/](https://github.com/ITI/ICS-Security-Tools/tree/master/tools)
+[Tools](https://github.com/ITI/ICS-Security-Tools/wiki/tools)
 
 Enjoy!
 
