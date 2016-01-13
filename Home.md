@@ -10,8 +10,9 @@ The code repository will house any specific scripts, tools, configurations, or o
 
 [./protocols/](https://github.com/ITI/ICS-Security-Tools/tree/master/protocols)
 
-./scripts/
-./tools/
+[./scripts/](https://github.com/ITI/ICS-Security-Tools/tree/master/scripts)
+
+[./tools/](https://github.com/ITI/ICS-Security-Tools/tree/master/tools)
 
 Enjoy!
 
